@@ -21,6 +21,8 @@ import java.nio.file.StandardOpenOption;
 import java.nio.file.attribute.BasicFileAttributes;
 import java.time.Duration;
 import java.time.Instant;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 @jakarta.ws.rs.Path("/api/tools/fs/files")
 @Consumes(MediaType.APPLICATION_JSON)
@@ -133,7 +135,7 @@ public class FileResource extends FsResourceSupport implements ToolBean {
 
     @Operation(
             operationId = "fs_files_replace",
-            summary = "Replaces all literal occurrences of a search string with a replacement string in an existing file (not regex)"
+            summary = "Replaces all literal occurrences of a search string with a replacement string in an existing file (not regex). Reports how many replacements were made and the first changed line. Zero matches is an error unless required=false."
     )
     @POST
     @jakarta.ws.rs.Path("/replace")
@@ -143,7 +145,7 @@ public class FileResource extends FsResourceSupport implements ToolBean {
                 throw new IllegalArgumentException("Request is required");
             }
 
-            if (request.search == null) {
+            if (request.search == null || request.search.isEmpty()) {
                 throw new IllegalArgumentException("search string is required");
             }
 
@@ -156,6 +158,27 @@ public class FileResource extends FsResourceSupport implements ToolBean {
 
             String content = Files.readString(path, StandardCharsets.UTF_8);
             String replacement = request.replacement == null ? "" : request.replacement;
+
+            // Count non-overlapping occurrences, mirroring String.replace semantics.
+            int count = 0;
+            int firstMatchIndex = -1;
+            int idx = 0;
+            while ((idx = content.indexOf(request.search, idx)) != -1) {
+                if (count == 0) {
+                    firstMatchIndex = idx;
+                }
+                count++;
+                idx += request.search.length();
+            }
+
+            if (count == 0) {
+                if (request.required) {
+                    throw new IllegalArgumentException(
+                        "replace found 0 matches in " + path + "; set required=false to allow a no-op");
+                }
+                return "0 replacements (no match)\n";
+            }
+
             String newContent = content.replace(request.search, replacement);
 
             Files.writeString(
@@ -166,13 +189,13 @@ public class FileResource extends FsResourceSupport implements ToolBean {
                     StandardOpenOption.WRITE
             );
 
-            return "replaced\n";
+            return count + " replacement(s)\n" + firstChangedContext(content, firstMatchIndex, newContent);
         });
     }
 
     @Operation(
             operationId = "fs_files_replace_regex",
-            summary = "Replaces all regex pattern matches with a replacement string in an existing file (uses String.replaceAll)"
+            summary = "Replaces all regex pattern matches with a replacement string in an existing file (uses String.replaceAll; $ and \\ in replacement are interpreted). Reports how many replacements were made and the first changed line. Zero matches is an error unless required=false."
     )
     @POST
     @jakarta.ws.rs.Path("/replace-regex")
@@ -182,7 +205,7 @@ public class FileResource extends FsResourceSupport implements ToolBean {
                 throw new IllegalArgumentException("Request is required");
             }
 
-            if (request.pattern == null) {
+            if (request.pattern == null || request.pattern.isEmpty()) {
                 throw new IllegalArgumentException("regex pattern is required");
             }
 
@@ -195,6 +218,26 @@ public class FileResource extends FsResourceSupport implements ToolBean {
 
             String content = Files.readString(path, StandardCharsets.UTF_8);
             String replacement = request.replacement == null ? "" : request.replacement;
+
+            // Count matches (and locate the first) before doing the actual replace.
+            Matcher matcher = Pattern.compile(request.pattern).matcher(content);
+            int count = 0;
+            int firstMatchIndex = -1;
+            while (matcher.find()) {
+                if (count == 0) {
+                    firstMatchIndex = matcher.start();
+                }
+                count++;
+            }
+
+            if (count == 0) {
+                if (request.required) {
+                    throw new IllegalArgumentException(
+                        "replace-regex found 0 matches in " + path + "; set required=false to allow a no-op");
+                }
+                return "0 replacements (no match)\n";
+            }
+
             String newContent = content.replaceAll(request.pattern, replacement);
 
             Files.writeString(
@@ -205,7 +248,7 @@ public class FileResource extends FsResourceSupport implements ToolBean {
                     StandardOpenOption.WRITE
             );
 
-            return "replaced (regex)\n";
+            return count + " replacement(s)\n" + firstChangedContext(content, firstMatchIndex, newContent);
         });
     }
 
@@ -467,6 +510,26 @@ public class FileResource extends FsResourceSupport implements ToolBean {
         }
 
         return path;
+    }
+
+    /**
+     * Returns a one-line context for the first replacement: the line number of the
+     * first match (1-based) and the resulting line content. The prefix before the
+     * first match is unchanged, so the line number is identical in the original and
+     * the new content.
+     */
+    private String firstChangedContext(String original, int firstMatchIndex, String newContent) {
+        int lineNo = 1;
+        for (int i = 0; i < firstMatchIndex && i < original.length(); i++) {
+            if (original.charAt(i) == '\n') {
+                lineNo++;
+            }
+        }
+
+        String[] newLines = newContent.split("\n", -1);
+        String line = (lineNo - 1 < newLines.length) ? newLines[lineNo - 1] : "";
+
+        return "line " + lineNo + ": " + line + "\n";
     }
 
     private ExecutionResponse wrap(String command, FileAction action) {
