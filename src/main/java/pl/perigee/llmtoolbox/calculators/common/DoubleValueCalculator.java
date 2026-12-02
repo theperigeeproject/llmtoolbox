@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators.common;
+package pl.perigee.llmtoolbox.calculators.common;
 
 public abstract class DoubleValueCalculator implements Calculator {
 

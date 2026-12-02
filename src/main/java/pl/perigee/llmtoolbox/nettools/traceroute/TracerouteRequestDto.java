@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.traceroute;
+package pl.perigee.llmtoolbox.nettools.traceroute;
 
 public class TracerouteRequestDto {
     public String host;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.security;
+package pl.perigee.llmtoolbox.security;
 
 import jakarta.enterprise.context.RequestScoped;
 

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.hosttools.monitor;
+package pl.perigee.llmtoolbox.hosttools.monitor;
 
 public class MonitorRequestDto {
 }

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.tcpconnect;
+package pl.perigee.llmtoolbox.nettools.tcpconnect;
 
 public class TcpConnectRequestDto {
     public String host;

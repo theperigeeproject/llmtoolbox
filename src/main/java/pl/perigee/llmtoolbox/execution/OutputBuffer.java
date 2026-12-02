@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.execution;
+package pl.perigee.llmtoolbox.execution;
 
 import java.io.ByteArrayOutputStream;
 import java.nio.charset.StandardCharsets;

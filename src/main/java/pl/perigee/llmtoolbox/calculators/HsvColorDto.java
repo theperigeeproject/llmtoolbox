@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 public class HsvColorDto implements ColorDto {
     public final double h, s, v;

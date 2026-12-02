@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 public class Point2DPairRequestDto {
     public Double x1;

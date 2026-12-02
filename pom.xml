@@ -3,7 +3,7 @@
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.sheahorn</groupId>
+    <groupId>pl.perigee</groupId>
     <artifactId>llmtoolbox</artifactId>
     <version>1.10.0</version>
 

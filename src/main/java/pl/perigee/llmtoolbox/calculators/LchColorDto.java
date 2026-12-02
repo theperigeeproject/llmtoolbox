@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 public class LchColorDto implements ColorDto {
     public final double L, C, h;

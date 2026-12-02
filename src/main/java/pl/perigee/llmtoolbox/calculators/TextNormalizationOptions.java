@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 public class TextNormalizationOptions {
     public Boolean case_sensitive = false;

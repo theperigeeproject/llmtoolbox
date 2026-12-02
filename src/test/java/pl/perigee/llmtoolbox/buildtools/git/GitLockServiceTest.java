@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.buildtools.git;
+package pl.perigee.llmtoolbox.buildtools.git;
 
-import com.sheahorn.llmtoolbox.buildtools.BuildLockSettings;
+import pl.perigee.llmtoolbox.buildtools.BuildLockSettings;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

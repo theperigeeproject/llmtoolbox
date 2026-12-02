@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.resource;
+package pl.perigee.llmtoolbox.resource;
 
-import com.sheahorn.llmtoolbox.buildtools.AbstractFamilyLockService;
+import pl.perigee.llmtoolbox.buildtools.AbstractFamilyLockService;
 import jakarta.enterprise.inject.Any;
 import jakarta.enterprise.inject.Instance;
 import jakarta.inject.Inject;

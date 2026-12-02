@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 public enum ColorSpace {
     HEX, RGB, HSL, HSV, CMYK,

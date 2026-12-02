@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.curl;
+package pl.perigee.llmtoolbox.nettools.curl;
 
 public enum HttpVerb {
     GET,

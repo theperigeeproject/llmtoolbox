@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.git;
+package pl.perigee.llmtoolbox.buildtools.git;
 
 import io.quarkus.test.junit.QuarkusTest;
 import jakarta.inject.Inject;

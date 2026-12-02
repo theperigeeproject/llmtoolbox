@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.execution;
+package pl.perigee.llmtoolbox.execution;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import org.eclipse.microprofile.config.inject.ConfigProperty;

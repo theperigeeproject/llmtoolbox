@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics;
+package pl.perigee.llmtoolbox.basics;
 
 import java.time.ZoneOffset;
 import java.time.ZonedDateTime;
@@ -7,7 +7,7 @@ import java.time.format.DateTimeFormatter;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 @Path("/api/tools/basics")
 @Consumes(MediaType.APPLICATION_JSON)

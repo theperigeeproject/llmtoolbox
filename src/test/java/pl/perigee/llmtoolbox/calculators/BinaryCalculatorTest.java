@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
-import com.sheahorn.llmtoolbox.calculators.BinaryCalculator;
+import pl.perigee.llmtoolbox.calculators.BinaryCalculator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

@@ -1,8 +1,8 @@
-package com.sheahorn.llmtoolbox.nettools.dig;
+package pl.perigee.llmtoolbox.nettools.dig;
 
-import com.sheahorn.llmtoolbox.execution.ExecutionResponse;
-import com.sheahorn.llmtoolbox.execution.Executor;
-import com.sheahorn.llmtoolbox.execution.ToolSupport;
+import pl.perigee.llmtoolbox.execution.ExecutionResponse;
+import pl.perigee.llmtoolbox.execution.Executor;
+import pl.perigee.llmtoolbox.execution.ToolSupport;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.POST;
@@ -10,7 +10,7 @@ import jakarta.ws.rs.Path;
 import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 import java.util.List;
 

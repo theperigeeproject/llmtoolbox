@@ -1,8 +1,8 @@
-package com.sheahorn.llmtoolbox.auth;
+package pl.perigee.llmtoolbox.auth;
 
-import com.sheahorn.llmtoolbox.domain.ApiKey;
-import com.sheahorn.llmtoolbox.domain.User;
-import com.sheahorn.llmtoolbox.service.ApiKeyService;
+import pl.perigee.llmtoolbox.domain.ApiKey;
+import pl.perigee.llmtoolbox.domain.User;
+import pl.perigee.llmtoolbox.service.ApiKeyService;
 import io.quarkus.elytron.security.common.BcryptUtil;
 import io.quarkus.narayana.jta.QuarkusTransaction;
 import io.quarkus.test.junit.QuarkusTest;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics.notes;
+package pl.perigee.llmtoolbox.basics.notes;
 
 public class NoteRequest {
     public Long id;

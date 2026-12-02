@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.hosttools.hardware;
+package pl.perigee.llmtoolbox.hosttools.hardware;
 
 public class HardwareRequestDto {
 }

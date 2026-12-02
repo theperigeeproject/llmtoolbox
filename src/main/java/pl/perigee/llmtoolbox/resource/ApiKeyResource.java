@@ -1,8 +1,8 @@
-package com.sheahorn.llmtoolbox.resource;
+package pl.perigee.llmtoolbox.resource;
 
-import com.sheahorn.llmtoolbox.domain.ApiKey;
-import com.sheahorn.llmtoolbox.domain.User;
-import com.sheahorn.llmtoolbox.service.ApiKeyService;
+import pl.perigee.llmtoolbox.domain.ApiKey;
+import pl.perigee.llmtoolbox.domain.User;
+import pl.perigee.llmtoolbox.service.ApiKeyService;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;
 import jakarta.ws.rs.*;

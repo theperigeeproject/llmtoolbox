@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics.memory;
+package pl.perigee.llmtoolbox.basics.memory;
 
 import java.time.Instant;
 

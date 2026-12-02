@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.basics;
+package pl.perigee.llmtoolbox.basics;
 
-import com.sheahorn.llmtoolbox.browser.BrowserSidecar;
+import pl.perigee.llmtoolbox.browser.BrowserSidecar;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;

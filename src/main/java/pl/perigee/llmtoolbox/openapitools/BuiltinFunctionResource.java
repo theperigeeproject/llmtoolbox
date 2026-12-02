@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.openapitools;
+package pl.perigee.llmtoolbox.openapitools;
 
-import com.sheahorn.llmtoolbox.auth.NoBearerAuth;
+import pl.perigee.llmtoolbox.auth.NoBearerAuth;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;

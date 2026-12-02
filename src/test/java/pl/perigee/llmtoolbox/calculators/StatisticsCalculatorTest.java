@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
-import com.sheahorn.llmtoolbox.calculators.StatisticsCalculator;
+import pl.perigee.llmtoolbox.calculators.StatisticsCalculator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

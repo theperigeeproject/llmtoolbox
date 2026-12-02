@@ -1,10 +1,10 @@
-package com.sheahorn.llmtoolbox.binpeek;
+package pl.perigee.llmtoolbox.binpeek;
 
-import com.sheahorn.llmtoolbox.execution.ExecutionResponse;
-import com.sheahorn.llmtoolbox.execution.Executor;
-import com.sheahorn.llmtoolbox.execution.ToolSupport;
-import com.sheahorn.llmtoolbox.fstools.info.FsResourceSupport;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.execution.ExecutionResponse;
+import pl.perigee.llmtoolbox.execution.Executor;
+import pl.perigee.llmtoolbox.execution.ToolSupport;
+import pl.perigee.llmtoolbox.fstools.info.FsResourceSupport;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;

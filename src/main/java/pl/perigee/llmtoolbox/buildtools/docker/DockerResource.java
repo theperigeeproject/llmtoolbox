@@ -1,14 +1,14 @@
-package com.sheahorn.llmtoolbox.buildtools.docker;
+package pl.perigee.llmtoolbox.buildtools.docker;
 
-import com.sheahorn.llmtoolbox.buildtools.LogToolCall;
-import com.sheahorn.llmtoolbox.execution.ExecutionResponse;
-import com.sheahorn.llmtoolbox.execution.Executor;
-import com.sheahorn.llmtoolbox.execution.ToolSupport;
+import pl.perigee.llmtoolbox.buildtools.LogToolCall;
+import pl.perigee.llmtoolbox.execution.ExecutionResponse;
+import pl.perigee.llmtoolbox.execution.Executor;
+import pl.perigee.llmtoolbox.execution.ToolSupport;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 @Path("/api/tools/devops/docker")
 @Consumes(MediaType.APPLICATION_JSON)

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;

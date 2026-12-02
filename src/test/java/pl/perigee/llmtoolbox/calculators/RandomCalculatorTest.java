@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
-import com.sheahorn.llmtoolbox.calculators.RandomCalculator;
+import pl.perigee.llmtoolbox.calculators.RandomCalculator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

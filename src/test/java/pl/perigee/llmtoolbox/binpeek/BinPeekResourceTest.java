@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.binpeek;
+package pl.perigee.llmtoolbox.binpeek;
 
 import io.quarkus.test.junit.QuarkusTest;
 import jakarta.inject.Inject;

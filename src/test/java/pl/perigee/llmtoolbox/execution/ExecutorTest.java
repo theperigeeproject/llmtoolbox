@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.execution;
+package pl.perigee.llmtoolbox.execution;
 
 import io.quarkus.test.junit.QuarkusTest;
 import io.quarkus.test.junit.QuarkusTestProfile;

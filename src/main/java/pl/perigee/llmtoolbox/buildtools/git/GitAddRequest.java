@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.git;
+package pl.perigee.llmtoolbox.buildtools.git;
 
 public class GitAddRequest {
     public String path;

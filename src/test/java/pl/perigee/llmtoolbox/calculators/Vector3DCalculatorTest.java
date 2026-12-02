@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
-import com.sheahorn.llmtoolbox.calculators.Vector3DCalculator;
+import pl.perigee.llmtoolbox.calculators.Vector3DCalculator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

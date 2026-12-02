@@ -1,7 +1,7 @@
-package com.sheahorn.llmtoolbox.service;
+package pl.perigee.llmtoolbox.service;
 
-import com.sheahorn.llmtoolbox.domain.ApiKey;
-import com.sheahorn.llmtoolbox.service.ApiKeyService;
+import pl.perigee.llmtoolbox.domain.ApiKey;
+import pl.perigee.llmtoolbox.service.ApiKeyService;
 import io.quarkus.test.junit.QuarkusTest;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;

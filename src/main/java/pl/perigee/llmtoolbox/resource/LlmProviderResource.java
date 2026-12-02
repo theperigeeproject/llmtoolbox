@@ -1,14 +1,14 @@
-package com.sheahorn.llmtoolbox.resource;
+package pl.perigee.llmtoolbox.resource;
 
-import com.sheahorn.llmtoolbox.domain.ApiMode;
-import com.sheahorn.llmtoolbox.domain.ApiType;
-import com.sheahorn.llmtoolbox.domain.Provider;
+import pl.perigee.llmtoolbox.domain.ApiMode;
+import pl.perigee.llmtoolbox.domain.ApiType;
+import pl.perigee.llmtoolbox.domain.Provider;
 import jakarta.transaction.Transactional;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 import java.net.URI;
 import java.net.http.HttpClient;

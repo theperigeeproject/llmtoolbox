@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.fstools.files;
+package pl.perigee.llmtoolbox.fstools.files;
 
 public class MoveFileRequestDto {
     public String sourcePath;

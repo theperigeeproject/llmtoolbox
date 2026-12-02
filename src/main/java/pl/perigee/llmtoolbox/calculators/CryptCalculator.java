@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
@@ -10,7 +10,7 @@ import java.util.zip.Adler32;
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
 
-import com.sheahorn.llmtoolbox.calculators.common.Calculator;
+import pl.perigee.llmtoolbox.calculators.common.Calculator;
 
 public class CryptCalculator implements Calculator {
 

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.domain;
+package pl.perigee.llmtoolbox.domain;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import io.quarkus.hibernate.orm.panache.PanacheEntityBase;

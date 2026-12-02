@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools;
+package pl.perigee.llmtoolbox.buildtools;
 
 import java.time.Instant;
 import java.util.concurrent.Callable;

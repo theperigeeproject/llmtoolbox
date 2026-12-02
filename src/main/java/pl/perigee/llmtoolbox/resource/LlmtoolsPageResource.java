@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.resource;
+package pl.perigee.llmtoolbox.resource;
 
-import com.sheahorn.llmtoolbox.config.ToolsetPrefix;
+import pl.perigee.llmtoolbox.config.ToolsetPrefix;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.POST;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.docker;
+package pl.perigee.llmtoolbox.buildtools.docker;
 
 public class DockerComposeRequest {
     public String composeFile;

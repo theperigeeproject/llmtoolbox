@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools;
+package pl.perigee.llmtoolbox.buildtools;
 
 import jakarta.annotation.Priority;
 import jakarta.inject.Inject;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.cargo;
+package pl.perigee.llmtoolbox.buildtools.cargo;
 
 public class CargoRequestDto {
     public String path;

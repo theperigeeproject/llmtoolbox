@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 public class HistogramAdjustmentDto implements ColorSource {
     public String source_color;

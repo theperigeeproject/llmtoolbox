@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.openapitools;
+package pl.perigee.llmtoolbox.openapitools;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;

@@ -1,14 +1,14 @@
-package com.sheahorn.llmtoolbox.resource;
+package pl.perigee.llmtoolbox.resource;
 
-import com.sheahorn.llmtoolbox.domain.LlmExecuteRequest;
-import com.sheahorn.llmtoolbox.domain.LlmExecuteResponse;
-import com.sheahorn.llmtoolbox.llm.LlmExecutionService;
+import pl.perigee.llmtoolbox.domain.LlmExecuteRequest;
+import pl.perigee.llmtoolbox.domain.LlmExecuteResponse;
+import pl.perigee.llmtoolbox.llm.LlmExecutionService;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 import java.util.Map;
 

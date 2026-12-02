@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.iperf;
+package pl.perigee.llmtoolbox.nettools.iperf;
 
 public class IperfRequestDto {
     public String host;

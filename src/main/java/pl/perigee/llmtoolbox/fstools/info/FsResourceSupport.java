@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.fstools.info;
+package pl.perigee.llmtoolbox.fstools.info;
 
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 

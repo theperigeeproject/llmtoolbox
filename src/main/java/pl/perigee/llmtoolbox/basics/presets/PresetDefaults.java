@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics.presets;
+package pl.perigee.llmtoolbox.basics.presets;
 
 import io.quarkus.narayana.jta.QuarkusTransaction;
 import io.quarkus.runtime.Startup;

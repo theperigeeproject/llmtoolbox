@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.browser;
+package pl.perigee.llmtoolbox.browser;
 
 import javax.imageio.IIOImage;
 import javax.imageio.ImageIO;

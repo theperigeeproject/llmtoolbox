@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.browser;
+package pl.perigee.llmtoolbox.browser;
 
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.openapi.annotations.Operation;

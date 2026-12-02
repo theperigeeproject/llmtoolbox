@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools;
+package pl.perigee.llmtoolbox.buildtools;
 
 import io.quarkus.test.junit.QuarkusTest;
 import org.junit.jupiter.api.Test;

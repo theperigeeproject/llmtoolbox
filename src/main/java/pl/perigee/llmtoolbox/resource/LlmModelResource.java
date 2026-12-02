@@ -1,7 +1,7 @@
-package com.sheahorn.llmtoolbox.resource;
+package pl.perigee.llmtoolbox.resource;
 
-import com.sheahorn.llmtoolbox.domain.Model;
-import com.sheahorn.llmtoolbox.domain.Provider;
+import pl.perigee.llmtoolbox.domain.Model;
+import pl.perigee.llmtoolbox.domain.Provider;
 import jakarta.transaction.Transactional;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;

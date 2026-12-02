@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.ping;
+package pl.perigee.llmtoolbox.nettools.ping;
 
 public class PingRequestDto {
     public String host;

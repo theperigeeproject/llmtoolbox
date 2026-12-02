@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.hosttools.netinfo;
+package pl.perigee.llmtoolbox.hosttools.netinfo;
 
 public class WhoisRequestDto {
     public String host;

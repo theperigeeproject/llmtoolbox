@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.llm;
+package pl.perigee.llmtoolbox.llm;
 
-import com.sheahorn.llmtoolbox.domain.*;
+import pl.perigee.llmtoolbox.domain.*;
 import io.quarkus.test.junit.QuarkusTest;
 import io.quarkus.test.junit.TestProfile;
 import io.restassured.http.ContentType;

@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.buildtools;
+package pl.perigee.llmtoolbox.buildtools;
 
-import com.sheahorn.llmtoolbox.buildtools.mvn.MvnLockService;
+import pl.perigee.llmtoolbox.buildtools.mvn.MvnLockService;
 import org.junit.jupiter.api.Test;
 
 import java.util.concurrent.CountDownLatch;

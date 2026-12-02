@@ -1,9 +1,9 @@
-package com.sheahorn.llmtoolbox.calculators.resource;
+package pl.perigee.llmtoolbox.calculators.resource;
 
-import com.sheahorn.llmtoolbox.calculators.BinaryCalculator;
-import com.sheahorn.llmtoolbox.calculators.CalculationResponse;
-import com.sheahorn.llmtoolbox.calculators.CalculatorRequestDto;
-import com.sheahorn.llmtoolbox.calculators.common.Calculator;
+import pl.perigee.llmtoolbox.calculators.BinaryCalculator;
+import pl.perigee.llmtoolbox.calculators.CalculationResponse;
+import pl.perigee.llmtoolbox.calculators.CalculatorRequestDto;
+import pl.perigee.llmtoolbox.calculators.common.Calculator;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.config.inject.ConfigProperty;

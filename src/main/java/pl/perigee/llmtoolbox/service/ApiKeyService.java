@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.service;
+package pl.perigee.llmtoolbox.service;
 
-import com.sheahorn.llmtoolbox.domain.ApiKey;
+import pl.perigee.llmtoolbox.domain.ApiKey;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;
 import org.eclipse.microprofile.config.inject.ConfigProperty;

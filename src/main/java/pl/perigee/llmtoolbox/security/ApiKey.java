@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.security;
+package pl.perigee.llmtoolbox.security;
 
 public class ApiKey {
     public final String userId;

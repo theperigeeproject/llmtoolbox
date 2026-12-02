@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.domain;
+package pl.perigee.llmtoolbox.domain;
 
 import io.quarkus.hibernate.orm.panache.PanacheEntityBase;
 import jakarta.persistence.Column;

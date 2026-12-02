@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.resource;
+package pl.perigee.llmtoolbox.resource;
 
 public class ProviderIdRequest {
     public String id;

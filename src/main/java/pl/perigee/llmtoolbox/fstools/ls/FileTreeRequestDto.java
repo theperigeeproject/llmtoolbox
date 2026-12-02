@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.fstools.ls;
+package pl.perigee.llmtoolbox.fstools.ls;
 
 public class FileTreeRequestDto {
     public String path;

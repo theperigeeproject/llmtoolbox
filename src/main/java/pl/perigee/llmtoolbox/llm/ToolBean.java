@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.llm;
+package pl.perigee.llmtoolbox.llm;
 
 /**
  * Marker interface for beans that expose tool functions callable by LLM agents.

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics.notes;
+package pl.perigee.llmtoolbox.basics.notes;
 
 import jakarta.persistence.*;
 import io.quarkus.hibernate.orm.panache.PanacheEntity;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.terminal;
+package pl.perigee.llmtoolbox.terminal;
 
 public class TerminalRequestDto {
     public String cmd;

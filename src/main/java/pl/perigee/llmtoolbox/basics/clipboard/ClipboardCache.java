@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics.clipboard;
+package pl.perigee.llmtoolbox.basics.clipboard;
 
 import java.util.concurrent.atomic.AtomicReference;
 import jakarta.enterprise.context.ApplicationScoped;

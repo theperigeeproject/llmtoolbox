@@ -1,12 +1,12 @@
-package com.sheahorn.llmtoolbox.calculators.resource;
+package pl.perigee.llmtoolbox.calculators.resource;
 
-import com.sheahorn.llmtoolbox.calculators.BaseCalculator;
-import com.sheahorn.llmtoolbox.calculators.BaseConversionRequestDto;
-import com.sheahorn.llmtoolbox.calculators.BitwiseRequestDto;
-import com.sheahorn.llmtoolbox.calculators.ByteComposeRequestDto;
-import com.sheahorn.llmtoolbox.calculators.ByteDecomposeRequestDto;
-import com.sheahorn.llmtoolbox.calculators.TextResponse;
-import com.sheahorn.llmtoolbox.calculators.common.Calculator;
+import pl.perigee.llmtoolbox.calculators.BaseCalculator;
+import pl.perigee.llmtoolbox.calculators.BaseConversionRequestDto;
+import pl.perigee.llmtoolbox.calculators.BitwiseRequestDto;
+import pl.perigee.llmtoolbox.calculators.ByteComposeRequestDto;
+import pl.perigee.llmtoolbox.calculators.ByteDecomposeRequestDto;
+import pl.perigee.llmtoolbox.calculators.TextResponse;
+import pl.perigee.llmtoolbox.calculators.common.Calculator;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.openapi.annotations.Operation;

@@ -1,9 +1,9 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 import java.security.SecureRandom;
 import java.util.UUID;
 
-import com.sheahorn.llmtoolbox.calculators.common.Calculator;
+import pl.perigee.llmtoolbox.calculators.common.Calculator;
 
 public class RandomCalculator implements Calculator {
 

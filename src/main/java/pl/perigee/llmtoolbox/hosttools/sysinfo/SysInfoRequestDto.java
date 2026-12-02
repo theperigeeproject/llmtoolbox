@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.hosttools.sysinfo;
+package pl.perigee.llmtoolbox.hosttools.sysinfo;
 
 public class SysInfoRequestDto {
 }

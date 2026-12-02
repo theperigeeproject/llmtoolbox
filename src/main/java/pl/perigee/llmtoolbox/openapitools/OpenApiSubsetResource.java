@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.openapitools;
+package pl.perigee.llmtoolbox.openapitools;
 
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -13,10 +13,10 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 
-import com.sheahorn.llmtoolbox.auth.NoBearerAuth;
-import com.sheahorn.llmtoolbox.basics.presets.PresetDefaults;
-import com.sheahorn.llmtoolbox.config.ToolsetPrefix;
-import com.sheahorn.llmtoolbox.custom.CustomFunction;
+import pl.perigee.llmtoolbox.auth.NoBearerAuth;
+import pl.perigee.llmtoolbox.basics.presets.PresetDefaults;
+import pl.perigee.llmtoolbox.config.ToolsetPrefix;
+import pl.perigee.llmtoolbox.custom.CustomFunction;
 
 import jakarta.inject.Inject;
 

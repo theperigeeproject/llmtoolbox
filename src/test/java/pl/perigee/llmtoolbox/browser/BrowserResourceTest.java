@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.browser;
+package pl.perigee.llmtoolbox.browser;
 
 import com.github.tomakehurst.wiremock.client.WireMock;
 import io.quarkus.test.common.QuarkusTestResource;

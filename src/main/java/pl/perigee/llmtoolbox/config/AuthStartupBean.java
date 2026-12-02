@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.config;
+package pl.perigee.llmtoolbox.config;
 
-import com.sheahorn.llmtoolbox.domain.User;
+import pl.perigee.llmtoolbox.domain.User;
 import io.quarkus.elytron.security.common.BcryptUtil;
 import io.quarkus.narayana.jta.QuarkusTransaction;
 import io.quarkus.runtime.Startup;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.auth;
+package pl.perigee.llmtoolbox.auth;
 
 import jakarta.annotation.Priority;
 import jakarta.ws.rs.Priorities;

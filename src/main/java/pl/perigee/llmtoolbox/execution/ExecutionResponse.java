@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.execution;
+package pl.perigee.llmtoolbox.execution;
 
 public class ExecutionResponse {
     public String command;

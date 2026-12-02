@@ -1,8 +1,8 @@
-package com.sheahorn.llmtoolbox.browser;
+package pl.perigee.llmtoolbox.browser;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.sheahorn.llmtoolbox.fstools.info.FsResourceSupport;
+import pl.perigee.llmtoolbox.fstools.info.FsResourceSupport;
 import jakarta.inject.Inject;
 
 import java.net.URI;

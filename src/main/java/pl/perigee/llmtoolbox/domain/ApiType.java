@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.domain;
+package pl.perigee.llmtoolbox.domain;
 
 public enum ApiType {
     ollama,

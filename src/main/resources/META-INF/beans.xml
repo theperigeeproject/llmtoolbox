@@ -3,6 +3,6 @@
        xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/beans_2_0.xsd"
        bean-discovery-mode="annotated">
     <interceptors>
-        <class>com.sheahorn.llmtoolbox.buildtools.ToolCallInterceptor</class>
+        <class>pl.perigee.llmtoolbox.buildtools.ToolCallInterceptor</class>
     </interceptors>
 </beans>

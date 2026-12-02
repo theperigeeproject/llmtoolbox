@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics.clipboard;
+package pl.perigee.llmtoolbox.basics.clipboard;
 
 public class ClipboardWriteRequestDto {
     public String content;

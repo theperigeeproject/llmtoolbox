@@ -1,14 +1,14 @@
-package com.sheahorn.llmtoolbox.terminal;
+package pl.perigee.llmtoolbox.terminal;
 
-import com.sheahorn.llmtoolbox.execution.ExecutionResponse;
-import com.sheahorn.llmtoolbox.execution.Executor;
+import pl.perigee.llmtoolbox.execution.ExecutionResponse;
+import pl.perigee.llmtoolbox.execution.Executor;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 @Path("/api/tools/terminal")
 @Consumes(MediaType.APPLICATION_JSON)

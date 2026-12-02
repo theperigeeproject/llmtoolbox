@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.git;
+package pl.perigee.llmtoolbox.buildtools.git;
 
 public class GitBranchSetUpstreamRequest {
     public String path;

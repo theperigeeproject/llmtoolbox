@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.browser;
+package pl.perigee.llmtoolbox.browser;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;

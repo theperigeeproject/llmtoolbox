@@ -1,8 +1,8 @@
-package com.sheahorn.llmtoolbox.llm;
+package pl.perigee.llmtoolbox.llm;
 
 import com.github.tomakehurst.wiremock.client.WireMock;
 import com.github.tomakehurst.wiremock.stubbing.Scenario;
-import com.sheahorn.llmtoolbox.domain.*;
+import pl.perigee.llmtoolbox.domain.*;
 import io.quarkus.test.common.QuarkusTestResource;
 import io.quarkus.test.junit.QuarkusTest;
 import io.quarkus.test.junit.TestProfile;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.hostinfo;
+package pl.perigee.llmtoolbox.nettools.hostinfo;
 
 public class HostInfoRequestDto {
 }

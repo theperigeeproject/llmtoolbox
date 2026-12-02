@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.gradle;
+package pl.perigee.llmtoolbox.buildtools.gradle;
 
 public class GradleRequestDto {
     public String path;

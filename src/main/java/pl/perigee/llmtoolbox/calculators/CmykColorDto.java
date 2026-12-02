@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 public class CmykColorDto implements ColorDto {
     public final double c, m, y, k;

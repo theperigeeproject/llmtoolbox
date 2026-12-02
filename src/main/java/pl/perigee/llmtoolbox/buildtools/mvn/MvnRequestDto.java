@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.mvn;
+package pl.perigee.llmtoolbox.buildtools.mvn;
 
 public class MvnRequestDto {
     public String path;

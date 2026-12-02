@@ -1,8 +1,8 @@
-package com.sheahorn.llmtoolbox.openapitools;
+package pl.perigee.llmtoolbox.openapitools;
 
-import com.sheahorn.llmtoolbox.basics.presets.Preset;
-import com.sheahorn.llmtoolbox.basics.presets.PresetDefaults;
-import com.sheahorn.llmtoolbox.openapitools.BuiltinFunctionCache;
+import pl.perigee.llmtoolbox.basics.presets.Preset;
+import pl.perigee.llmtoolbox.basics.presets.PresetDefaults;
+import pl.perigee.llmtoolbox.openapitools.BuiltinFunctionCache;
 import io.quarkus.test.junit.QuarkusTest;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;

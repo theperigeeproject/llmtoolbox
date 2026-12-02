@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.fstools.tail;
+package pl.perigee.llmtoolbox.fstools.tail;
 
 public class TailRequestDto {
     public String path;

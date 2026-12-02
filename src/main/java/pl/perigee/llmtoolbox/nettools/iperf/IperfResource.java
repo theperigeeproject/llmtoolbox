@@ -1,13 +1,13 @@
-package com.sheahorn.llmtoolbox.nettools.iperf;
+package pl.perigee.llmtoolbox.nettools.iperf;
 
-import com.sheahorn.llmtoolbox.execution.ExecutionResponse;
-import com.sheahorn.llmtoolbox.execution.Executor;
-import com.sheahorn.llmtoolbox.execution.ToolSupport;
+import pl.perigee.llmtoolbox.execution.ExecutionResponse;
+import pl.perigee.llmtoolbox.execution.Executor;
+import pl.perigee.llmtoolbox.execution.ToolSupport;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 @Path("/api/tools/net/iperf")
 @Consumes(MediaType.APPLICATION_JSON)

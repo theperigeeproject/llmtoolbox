@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 import java.text.Normalizer;
 import java.util.ArrayList;
@@ -6,7 +6,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import com.sheahorn.llmtoolbox.calculators.common.DoubleValueCalculator;
+import pl.perigee.llmtoolbox.calculators.common.DoubleValueCalculator;
 
 public class TextCalculator extends DoubleValueCalculator {
 

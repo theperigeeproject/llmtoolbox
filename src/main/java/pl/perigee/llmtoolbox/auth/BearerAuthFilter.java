@@ -1,7 +1,7 @@
-package com.sheahorn.llmtoolbox.auth;
+package pl.perigee.llmtoolbox.auth;
 
-import com.sheahorn.llmtoolbox.security.ApiKey;
-import com.sheahorn.llmtoolbox.security.ApiKeyResolver;
+import pl.perigee.llmtoolbox.security.ApiKey;
+import pl.perigee.llmtoolbox.security.ApiKeyResolver;
 import jakarta.annotation.Priority;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Priorities;

@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.buildtools.cmake;
+package pl.perigee.llmtoolbox.buildtools.cmake;
 
 import java.util.LinkedHashMap;
 import java.util.Map;

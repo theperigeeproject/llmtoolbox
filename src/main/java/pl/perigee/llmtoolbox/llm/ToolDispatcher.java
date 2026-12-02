@@ -1,9 +1,9 @@
-package com.sheahorn.llmtoolbox.llm;
+package pl.perigee.llmtoolbox.llm;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.sheahorn.llmtoolbox.basics.presets.PresetDefaults;
-import com.sheahorn.llmtoolbox.openapitools.BuiltinFunctionCache;
+import pl.perigee.llmtoolbox.basics.presets.PresetDefaults;
+import pl.perigee.llmtoolbox.openapitools.BuiltinFunctionCache;
 import io.quarkus.arc.Arc;
 import io.quarkus.runtime.StartupEvent;
 import jakarta.enterprise.context.ApplicationScoped;

@@ -1,10 +1,10 @@
-package com.sheahorn.llmtoolbox.basics.clipboard;
+package pl.perigee.llmtoolbox.basics.clipboard;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 @Path("/api/tools/clipboard")
 @Consumes(MediaType.APPLICATION_JSON)

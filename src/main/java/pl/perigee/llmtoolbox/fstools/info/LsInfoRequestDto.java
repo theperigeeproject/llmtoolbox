@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.fstools.info;
+package pl.perigee.llmtoolbox.fstools.info;
 
 public class LsInfoRequestDto {
     public String path;

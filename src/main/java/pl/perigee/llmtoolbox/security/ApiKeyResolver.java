@@ -1,7 +1,7 @@
-package com.sheahorn.llmtoolbox.security;
+package pl.perigee.llmtoolbox.security;
 
-import com.sheahorn.llmtoolbox.domain.User;
-import com.sheahorn.llmtoolbox.service.ApiKeyService;
+import pl.perigee.llmtoolbox.domain.User;
+import pl.perigee.llmtoolbox.service.ApiKeyService;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
@@ -32,7 +32,7 @@ public class ApiKeyResolver {
         }
         // User-created API keys (hashed)
         String keyHash = apiKeyService.hashKey(providedKey);
-        com.sheahorn.llmtoolbox.domain.ApiKey entity = apiKeyService.findByKeyHash(keyHash);
+        pl.perigee.llmtoolbox.domain.ApiKey entity = apiKeyService.findByKeyHash(keyHash);
         if (entity != null) {
             User user = User.findById(entity.userId);
             if (user != null) {

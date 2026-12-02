@@ -1,10 +1,10 @@
-package com.sheahorn.llmtoolbox.buildtools;
+package pl.perigee.llmtoolbox.buildtools;
 
-import com.sheahorn.llmtoolbox.buildtools.cargo.CargoLockService;
-import com.sheahorn.llmtoolbox.buildtools.docker.DockerLockService;
-import com.sheahorn.llmtoolbox.buildtools.git.GitLockService;
-import com.sheahorn.llmtoolbox.buildtools.gradle.GradleLockService;
-import com.sheahorn.llmtoolbox.buildtools.mvn.MvnLockService;
+import pl.perigee.llmtoolbox.buildtools.cargo.CargoLockService;
+import pl.perigee.llmtoolbox.buildtools.docker.DockerLockService;
+import pl.perigee.llmtoolbox.buildtools.git.GitLockService;
+import pl.perigee.llmtoolbox.buildtools.gradle.GradleLockService;
+import pl.perigee.llmtoolbox.buildtools.mvn.MvnLockService;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;

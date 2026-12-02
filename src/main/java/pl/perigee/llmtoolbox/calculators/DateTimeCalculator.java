@@ -1,11 +1,11 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 import java.time.*;
 import java.time.format.DateTimeFormatter;
 import java.time.temporal.ChronoUnit;
 import java.time.temporal.WeekFields;
 
-import com.sheahorn.llmtoolbox.calculators.common.DoubleValueCalculator;
+import pl.perigee.llmtoolbox.calculators.common.DoubleValueCalculator;
 
 public class DateTimeCalculator extends DoubleValueCalculator {
 

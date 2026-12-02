@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.auth;
+package pl.perigee.llmtoolbox.auth;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;

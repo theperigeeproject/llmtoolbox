@@ -1,7 +1,7 @@
-package com.sheahorn.llmtoolbox.buildtools.mvn;
+package pl.perigee.llmtoolbox.buildtools.mvn;
 
-import com.sheahorn.llmtoolbox.buildtools.AbstractFamilyLockService;
-import com.sheahorn.llmtoolbox.buildtools.BuildLockSettings;
+import pl.perigee.llmtoolbox.buildtools.AbstractFamilyLockService;
+import pl.perigee.llmtoolbox.buildtools.BuildLockSettings;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 

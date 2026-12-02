@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.basics.presets;
+package pl.perigee.llmtoolbox.basics.presets;
 
 public class PresetRequest {
     public String name;

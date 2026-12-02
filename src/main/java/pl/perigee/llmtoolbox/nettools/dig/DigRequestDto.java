@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.dig;
+package pl.perigee.llmtoolbox.nettools.dig;
 
 import java.util.List;
 

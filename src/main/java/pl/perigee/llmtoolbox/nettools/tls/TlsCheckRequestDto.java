@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.nettools.tls;
+package pl.perigee.llmtoolbox.nettools.tls;
 
 public class TlsCheckRequestDto {
     public String host;

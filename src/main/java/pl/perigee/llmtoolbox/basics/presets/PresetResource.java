@@ -1,11 +1,11 @@
-package com.sheahorn.llmtoolbox.basics.presets;
+package pl.perigee.llmtoolbox.basics.presets;
 
 import jakarta.transaction.Transactional;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import org.eclipse.microprofile.openapi.annotations.Operation;
-import com.sheahorn.llmtoolbox.llm.ToolBean;
+import pl.perigee.llmtoolbox.llm.ToolBean;
 
 import java.util.*;
 import java.util.stream.Collectors;

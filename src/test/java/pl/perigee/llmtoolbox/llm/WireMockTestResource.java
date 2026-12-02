@@ -1,4 +1,4 @@
-package com.sheahorn.llmtoolbox.llm;
+package pl.perigee.llmtoolbox.llm;
 
 import com.github.tomakehurst.wiremock.WireMockServer;
 import com.github.tomakehurst.wiremock.core.WireMockConfiguration;

@@ -1,10 +1,10 @@
-package com.sheahorn.llmtoolbox.calculators;
+package pl.perigee.llmtoolbox.calculators;
 
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
-import com.sheahorn.llmtoolbox.calculators.common.DoubleValueCalculator;
+import pl.perigee.llmtoolbox.calculators.common.DoubleValueCalculator;
 
 public class StatisticsCalculator extends DoubleValueCalculator {
 

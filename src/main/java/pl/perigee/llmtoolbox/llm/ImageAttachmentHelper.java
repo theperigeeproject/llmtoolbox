@@ -1,6 +1,6 @@
-package com.sheahorn.llmtoolbox.llm;
+package pl.perigee.llmtoolbox.llm;
 
-import com.sheahorn.llmtoolbox.fstools.info.FsResourceSupport;
+import pl.perigee.llmtoolbox.fstools.info.FsResourceSupport;
 import jakarta.enterprise.context.ApplicationScoped;
 
 import java.io.IOException;
