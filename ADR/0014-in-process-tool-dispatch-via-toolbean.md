@@ -16,7 +16,7 @@ The `ToolDispatcher` is the central component that routes LLM tool calls to the 
 
 ### ToolBean Marker Interface
 
-A **marker interface** `ToolBean` (`com.sheahorn.llmtoolbox.llm.ToolBean`) identifies CDI beans that expose dispatchable tool methods:
+A **marker interface** `ToolBean` (`pl.perigee.llmtoolbox.llm.ToolBean`) identifies CDI beans that expose dispatchable tool methods:
 
 ```java
 public interface ToolBean {
@@ -86,4 +86,4 @@ The `dispatch(String operationId, String argumentsJson)` method:
 - Adding a new tool requires: (1) `implements ToolBean` on the resource class, (2) `@Operation(operationId = "...", summary = "...")` on the method. The CDI scan picks it up automatically.
 - The `QUERY_PARAM` and `PATH_PARAM` binding strategies were removed after all tools were migrated to body DTOs (see ADR-0013). If a future tool genuinely needs path or query parameters, these strategies can be restored — but the preference is body DTOs.
 - `BuiltinFunctionCache` and `ToolDispatcher` both read the OpenAPI spec at startup, but for different purposes: `BuiltinFunctionCache` for operationId→description mapping, `ToolDispatcher` for nothing (it uses CDI). The OpenAPI spec remains the single source of truth for tool metadata exposed to LLMs.
-- The `ToolBean` interface is in `com.sheahorn.llmtoolbox.llm` alongside `ToolDispatcher`, keeping the dispatch mechanism co-located.
+- The `ToolBean` interface is in `pl.perigee.llmtoolbox.llm` alongside `ToolDispatcher`, keeping the dispatch mechanism co-located.

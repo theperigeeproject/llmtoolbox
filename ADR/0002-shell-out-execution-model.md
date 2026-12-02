@@ -9,7 +9,7 @@ llmtoolbox tools need to interact with the host system: run system commands (`pi
 
 ## Decision
 
-All external command execution goes through a single **`Executor`** class (`com.sheahorn.llmtoolbox.execution.Executor`) that:
+All external command execution goes through a single **`Executor`** class (`pl.perigee.llmtoolbox.execution.Executor`) that:
 
 - Wraps `ProcessBuilder("sh", "-c", command)` — every command is executed via a shell
 - Applies a configurable timeout (`llmtoolbox.command.timeout-seconds`, default 30s)

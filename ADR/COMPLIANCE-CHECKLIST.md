@@ -133,7 +133,7 @@ If a check fails, explain what's wrong and what would fix it.
 
 ## ADR-0014: In-Process Tool Dispatch via ToolBean Marker Interface and CDI
 
-- [ ] `ToolBean` marker interface exists in `com.sheahorn.llmtoolbox.llm.ToolBean`
+- [ ] `ToolBean` marker interface exists in `pl.perigee.llmtoolbox.llm.ToolBean`
 - [ ] Every resource class with `@Operation`-annotated tool methods implements `ToolBean`
 - [ ] `Calculator` interface extends `ToolBean` (so all calculators are automatically discoverable)
 - [ ] `ToolDispatcher` scans for `ToolBean` instances via CDI at startup (`Arc.container().select(ToolBean.class)`)
