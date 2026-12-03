@@ -13,6 +13,9 @@ build.log
 test.log
 run.log
 
+# Docker env (docker/.env — the sample is tracked)
+.env
+
 # Browser sidecar
 browser/config.yaml
 browser/.venv/
