@@ -23,6 +23,7 @@ RUN apt-get update \
  && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
       openjdk-17-jdk-headless \
       git \
+      openssh-client \
       maven \
       cmake \
       cargo \
@@ -44,11 +45,19 @@ RUN apt-get update \
 ARG UID=1000
 ARG GID=1000
 
+# Git host whose SSH key we pin at build time. No runtime TOFU.
+ARG GIT_HOST=github.com
+
 RUN groupadd --gid "${GID}" app \
  && useradd --uid "${UID}" --gid "${GID}" \
       --create-home --shell /bin/bash app \
  && mkdir -p /app /work \
- && chown app:app /app /work
+ && chown app:app /app /work \
+ && mkdir -p /home/app/.ssh \
+ && ssh-keyscan -t ed25519 -t rsa "${GIT_HOST}" > /home/app/.ssh/known_hosts 2>/dev/null \
+ && chown -R app:app /home/app/.ssh \
+ && chmod 700 /home/app/.ssh \
+ && chmod 644 /home/app/.ssh/known_hosts
 
 ENV GRADLE_USER_HOME=/home/app/.gradle
 

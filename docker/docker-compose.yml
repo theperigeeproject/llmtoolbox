@@ -14,17 +14,13 @@ services:
     volumes:
       # SSH private key for git — mounted read-only, never baked into the image.
       - ${PRIVKEY_PATH:?set PRIVKEY_PATH in .env}:/home/app/.ssh/id_ed25519:ro
-      # Known hosts (optional). Omit to skip — ssh then falls back to StrictHostKeyChecking=ask.
-      - ${KNOWN_HOSTS_PATH:-/dev/null}:/home/app/.ssh/known_hosts:ro
     entrypoint:
       - /bin/sh
       - -c
       - |
         set -eu
-        mkdir -p /home/app/.ssh
-        chmod 700 /home/app/.ssh
         chmod 600 /home/app/.ssh/id_ed25519 2>/dev/null || true
         git config --global user.name  "${GIT_USER_NAME}"
         git config --global user.email "${GIT_USER_EMAIL}"
-        export GIT_SSH_COMMAND="ssh -i /home/app/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+        export GIT_SSH_COMMAND="ssh -i /home/app/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
         exec /usr/bin/tini -- java -jar /app/server.jar
