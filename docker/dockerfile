@@ -1,7 +1,24 @@
+# ---- build stage -----------------------------------------------------------
+FROM maven:3.9-eclipse-temurin-17 AS build
+
+WORKDIR /build
+
+# Layer 1: deps only. pom.xml change → this layer + everything below rebuilds;
+# src change → this layer stays cached, no re-download.
+COPY pom.xml .
+RUN mvn -B dependency:go-offline
+
+# Layer 2: sources. Building the jar is the only thing that depends on them.
+COPY src ./src
+RUN mvn -B package -DskipTests
+
+# ---- runtime stage ---------------------------------------------------------
 FROM debian:bookworm-slim
 
 ENV LANG=C.UTF-8
 
+# Full toolchain — llmtoolbox shells out to these at runtime.
+# JDK (not JRE) is required: the app drives `mvn`, which needs javac.
 RUN apt-get update \
  && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
       openjdk-17-jdk-headless \
@@ -34,6 +51,9 @@ RUN groupadd --gid "${GID}" app \
  && chown app:app /app /work
 
 ENV GRADLE_USER_HOME=/home/app/.gradle
+
+# The runner jar — built fresh in the build stage, no host target/ dependency.
+COPY --from=build --chown=app:app /build/target/*-runner.jar /app/server.jar
 
 WORKDIR /work
 USER app

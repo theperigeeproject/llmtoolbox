@@ -1,0 +1,39 @@
+# Build context root — send the daemon only what the build actually needs.
+
+.git
+.gitignore
+.dockerignore
+docker/docker-compose.yml
+docker/.env
+docker/.env.sample
+target/
+data/
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# Local overrides & secrets
+dev.application.properties
+app.properties
+.env
+
+# Logs
+*.log
+
+# Session handoff (untracked by design)
+SESSION-HANDOFF.md
+SESSION_HANDOFF.md
+
+# Browser sidecar (python, opt-in at runtime)
+browser/.venv/
+browser/profiles/
+browser/__pycache__/
+browser/config.yaml
+
+# Docs/examples not needed to build
+README.md
+LICENSE
+examples/
+ADR/
